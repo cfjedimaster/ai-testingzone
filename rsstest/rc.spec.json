@@ -1,0 +1,19 @@
+{
+  "item": "article.post-card",
+  "dedupe": "link",
+  "minItems": 3,
+  "fields": {
+    "title": {
+      "sel": "h2 a"
+    },
+    "link": {
+      "sel": "h2 a",
+      "attr": "href",
+      "base": "https://www.raymondcamden.com"
+    },
+    "date": {
+      "sel": "time",
+      "attr": "datetime"
+    }
+  }
+}

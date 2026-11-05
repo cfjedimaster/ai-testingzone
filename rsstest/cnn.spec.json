@@ -1,0 +1,14 @@
+{
+  "item": "li[data-open-link]",
+  "dedupe": "link",
+  "minItems": 10,
+  "fields": {
+    "title": { "sel": ".container__headline-text" },
+    "link": { "attr": "data-open-link", "base": "https://www.cnn.com" },
+    "date": {
+      "attr": "data-open-link",
+      "match": "/(\\d{4})/(\\d{2})/(\\d{2})/",
+      "format": "$1-$2-$3"
+    }
+  }
+}

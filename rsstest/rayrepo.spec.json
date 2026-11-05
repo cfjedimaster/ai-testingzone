@@ -1,0 +1,19 @@
+{
+  "item": "li[itemprop=\"owns\"]",
+  "dedupe": "link",
+  "minItems": 15,
+  "fields": {
+    "title": {
+      "sel": "a[itemprop=\"name codeRepository\"]"
+    },
+    "link": {
+      "sel": "a[itemprop=\"name codeRepository\"]",
+      "attr": "href",
+      "base": "https://github.com"
+    },
+    "date": {
+      "sel": "relative-time",
+      "attr": "datetime"
+    }
+  }
+}
