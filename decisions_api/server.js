@@ -51,6 +51,7 @@ async function analyzeImageWithDecisionsAPI(base64Image, mimeType) {
     }
   };
 
+  const startTime = performance.now();
   const response = await fetch('https://generativelanguage.googleapis.com/v1beta/decisions', {
     method: 'POST',
     headers: {
@@ -61,6 +62,8 @@ async function analyzeImageWithDecisionsAPI(base64Image, mimeType) {
   });
 
   const data = await response.json();
+  const durationMs = (performance.now() - startTime).toFixed(2);
+  console.log(`Gemini Decisions API call completed in ${durationMs} ms`);
   if (!response.ok) {
     const message = data?.error?.message || `Gemini API error (${response.status})`;
     throw new Error(message);
