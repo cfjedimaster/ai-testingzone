@@ -1,0 +1,10 @@
+{
+  "name": "decisions-api-cat-demo",
+  "version": "1.0.0",
+  "description": "Vanilla web demo of the Gemini Decisions API (gemini-decision-1)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

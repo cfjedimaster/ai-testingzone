@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Inspector — Gemini Decisions API Demo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>🐾 Cat Inspector</h1>
+      <p class="subtitle">
+        Powered by the <a href="https://aistudio.google.com/docs/decisions-api" target="_blank" rel="noopener">Gemini Decisions API</a> (<code>gemini-decision-1</code>)
+      </p>
+    </header>
+
+    <section class="upload-section">
+      <label for="imageInput" class="camera-btn" id="uploadBtnLabel">
+        📷 Take Photo or Select Image
+      </label>
+      <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+        capture="environment"
+        hidden
+      >
+    </section>
+
+    <section id="previewSection" class="preview-section hidden">
+      <div class="image-wrapper">
+        <img id="imagePreview" alt="Selected photo preview">
+      </div>
+    </section>
+
+    <section id="statusSection" class="status-section hidden">
+      <div class="spinner"></div>
+      <p id="statusText">Evaluating decisions with <code>gemini-decision-1</code>…</p>
+    </section>
+
+    <section id="errorSection" class="error-section hidden">
+      <p id="errorText"></p>
+    </section>
+
+    <section id="resultsSection" class="results-section hidden">
+      <h2>Decision Results</h2>
+      <div class="cards" id="decisionCards">
+        <div class="card" id="card-is_cat">
+          <div class="card-header">
+            <span class="card-title">🐱 Is it a cat?</span>
+            <span class="badge" id="badge-is_cat">—</span>
+          </div>
+          <div class="meter-row">
+            <span>Probability (<code>noul</code>)</span>
+            <strong id="prob-is_cat">0%</strong>
+          </div>
+          <div class="meter"><div class="meter-fill" id="bar-is_cat"></div></div>
+          <div class="meta-row">
+            <span>Confidence</span>
+            <span id="conf-is_cat">—</span>
+          </div>
+        </div>
+
+        <div class="card" id="card-is_asleep">
+          <div class="card-header">
+            <span class="card-title">😴 Is the cat asleep?</span>
+            <span class="badge" id="badge-is_asleep">—</span>
+          </div>
+          <div class="meter-row">
+            <span>Probability (<code>noul</code>)</span>
+            <strong id="prob-is_asleep">0%</strong>
+          </div>
+          <div class="meter"><div class="meter-fill" id="bar-is_asleep"></div></div>
+          <div class="meta-row">
+            <span>Confidence</span>
+            <span id="conf-is_asleep">—</span>
+          </div>
+        </div>
+
+        <div class="card" id="card-on_keyboard">
+          <div class="card-header">
+            <span class="card-title">⌨️ Is the cat on a keyboard?</span>
+            <span class="badge" id="badge-on_keyboard">—</span>
+          </div>
+          <div class="meter-row">
+            <span>Probability (<code>noul</code>)</span>
+            <strong id="prob-on_keyboard">0%</strong>
+          </div>
+          <div class="meter"><div class="meter-fill" id="bar-on_keyboard"></div></div>
+          <div class="meta-row">
+            <span>Confidence</span>
+            <span id="conf-on_keyboard">—</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="raw-json">
+        <summary>View Raw Decisions API Response</summary>
+        <pre id="rawOutput"></pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
