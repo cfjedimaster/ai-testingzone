@@ -1,0 +1,163 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 7297 >>
+stream
+q 0.120 0.250 0.690 rg 0.00 784.00 612.00 8.00 re f Q
+0.060 0.090 0.160 rg
+BT /F2 20.0 Tf 1 0 0 1 54.00 740.00 Tm (Elena Rostova, Ph.D.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 11.0 Tf 1 0 0 1 54.00 722.00 Tm (Principal AI & Machine Learning Systems Architect) Tj ET
+0.380 0.430 0.500 rg
+BT /F1 9.2 Tf 1 0 0 1 54.00 707.00 Tm (Seattle, WA  |  elena.rostova@example.com  |  github.com/erostova  |  linkedin.com/in/elenarostova) Tj ET
+q 0.120 0.250 0.690 RG 1.00 w 54.00 695.00 m 558.00 695.00 l S Q
+0.120 0.250 0.690 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 673.00 Tm (EXECUTIVE SUMMARY) Tj ET
+q 0.840 0.870 0.910 RG 0.60 w 54.00 668.00 m 558.00 668.00 l S Q
+0.180 0.210 0.270 rg
+BT /F1 9.6 Tf 1 0 0 1 54.00 655.00 Tm (Principal ML & Distributed Systems leader with 12+ years of experience architecting high-throughput inference) Tj ET
+0.180 0.210 0.270 rg
+BT /F1 9.6 Tf 1 0 0 1 54.00 641.50 Tm (platforms, foundation-model fine-tuning pipelines, and real-time ranking systems at global scale. Proven track record) Tj ET
+0.180 0.210 0.270 rg
+BT /F1 9.6 Tf 1 0 0 1 54.00 628.00 Tm (leading multi-team technical strategy, mentoring staff engineers, and delivering multi-million-dollar infrastructure) Tj ET
+0.180 0.210 0.270 rg
+BT /F1 9.6 Tf 1 0 0 1 54.00 614.50 Tm (efficiency gains.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 593.00 Tm (EXPERIENCE) Tj ET
+q 0.840 0.870 0.910 RG 0.60 w 54.00 588.00 m 558.00 588.00 l S Q
+0.070 0.100 0.170 rg
+BT /F2 10.2 Tf 1 0 0 1 54.00 575.00 Tm (Principal ML Infrastructure Architect) Tj ET
+0.400 0.450 0.520 rg
+BT /F1 9.0 Tf 1 0 0 1 481.96 575.00 Tm (Jan 2023 - Present) Tj ET
+0.330 0.380 0.450 rg
+BT /F3 9.3 Tf 1 0 0 1 54.00 562.00 Tm (Stratos Cloud AI - Seattle, WA) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 548.50 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 548.50 Tm (Set multi-year architecture direction for the core LLM & multimodal serving platform handling 40B+ daily predictions at) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 535.70 Tm (99.99% availability across 6 global regions.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 520.90 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 520.90 Tm (Designed dynamic KV-cache routing and speculative decoding runtime in Rust and CUDA/C++, reducing p99 token) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 508.10 Tm (latency by 64% and saving $2.4M/year in GPU compute spend.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 493.30 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 493.30 Tm (Directly led an architecture council of 4 staff engineers and mentored 14 senior/staff ML engineers across inference,) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 480.50 Tm (evaluation, and training-data teams.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 465.70 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 465.70 Tm (Authored the company-wide model evaluation & safety gating framework adopted across 18 production product lines.) Tj ET
+0.070 0.100 0.170 rg
+BT /F2 10.2 Tf 1 0 0 1 54.00 444.90 Tm (Staff Machine Learning Engineer \(Tech Lead Manager\)) Tj ET
+0.400 0.450 0.520 rg
+BT /F1 9.0 Tf 1 0 0 1 474.96 444.90 Tm (Apr 2019 - Dec 2022) Tj ET
+0.330 0.380 0.450 rg
+BT /F3 9.3 Tf 1 0 0 1 54.00 431.90 Tm (Cascade Commerce - Seattle, WA) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 418.40 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 418.40 Tm (Managed a 9-person Applied ML & Ranking team responsible for personalized search and recommendations driving) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 405.60 Tm ($310M in annual incremental GMV \(+6.8% conversion lift\).) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 390.80 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 390.80 Tm (Architected a unified real-time feature store \(Kafka, Flink, Redis, Ray\) cutting model iteration cycles from 3 weeks to 2) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 378.00 Tm (days across 50+ data scientists.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 363.20 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 363.20 Tm (Led migration from batch Spark scoring to online two-tower neural retrieval, improving NDCG@10 by 14.2% while) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 350.40 Tm (holding p95 serving latency under 28 ms.) Tj ET
+0.070 0.100 0.170 rg
+BT /F2 10.2 Tf 1 0 0 1 54.00 329.60 Tm (Senior Machine Learning Engineer) Tj ET
+0.400 0.450 0.520 rg
+BT /F1 9.0 Tf 1 0 0 1 477.96 329.60 Tm (Jul 2016 - Mar 2019) Tj ET
+0.330 0.380 0.450 rg
+BT /F3 9.3 Tf 1 0 0 1 54.00 316.60 Tm (Vanguard Signal Labs - San Francisco, CA) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 303.10 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 303.10 Tm (Built distributed PyTorch training pipelines on 128-GPU clusters for fraud-detection graph neural networks, catching) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 290.30 Tm (29% more fraudulent transactions while reducing false positives by 41%.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 275.50 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 275.50 Tm (Designed automated drift detection and shadow-deployment tooling that eliminated silent model regressions.) Tj ET
+0.070 0.100 0.170 rg
+BT /F2 10.2 Tf 1 0 0 1 54.00 254.70 Tm (Machine Learning Engineer) Tj ET
+0.400 0.450 0.520 rg
+BT /F1 9.0 Tf 1 0 0 1 475.95 254.70 Tm (Jun 2014 - Jun 2016) Tj ET
+0.330 0.380 0.450 rg
+BT /F3 9.3 Tf 1 0 0 1 54.00 241.70 Tm (Vanguard Signal Labs - San Francisco, CA) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.4 Tf 1 0 0 1 56.00 228.20 Tm (-) Tj ET
+0.160 0.200 0.260 rg
+BT /F1 9.4 Tf 1 0 0 1 66.00 228.20 Tm (Implemented real-time anomaly scoring services in Python and Go processing 85,000 events/sec.) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 203.40 Tm (SELECTED PUBLICATIONS, PATENTS & OPEN SOURCE) Tj ET
+q 0.840 0.870 0.910 RG 0.60 w 54.00 198.40 m 558.00 198.40 l S Q
+0.100 0.130 0.200 rg
+BT /F2 9.4 Tf 1 0 0 1 54.00 185.40 Tm (Patents: ) Tj ET
+0.200 0.240 0.300 rg
+BT /F1 9.4 Tf 1 0 0 1 93.33 185.40 Tm (US11,842,190 \(Adaptive Speculative Decoding Scheduler\); US11,205,412 \(Low-Latency Feature Hydration\)) Tj ET
+0.100 0.130 0.200 rg
+BT /F2 9.4 Tf 1 0 0 1 54.00 170.10 Tm (Community: ) Tj ET
+0.200 0.240 0.300 rg
+BT /F1 9.4 Tf 1 0 0 1 109.92 170.10 Tm (Core maintainer of open-source GPU batching router \(4.8k GitHub stars\); Keynote speaker at MLSys 2025) Tj ET
+0.200 0.240 0.300 rg
+BT /F1 9.4 Tf 1 0 0 1 109.92 157.30 Tm (& KubeCon AI) Tj ET
+0.120 0.250 0.690 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 138.00 Tm (TECHNICAL EXPERTISE & EDUCATION) Tj ET
+q 0.840 0.870 0.910 RG 0.60 w 54.00 133.00 m 558.00 133.00 l S Q
+0.100 0.130 0.200 rg
+BT /F2 9.4 Tf 1 0 0 1 54.00 120.00 Tm (Systems & ML: ) Tj ET
+0.200 0.240 0.300 rg
+BT /F1 9.4 Tf 1 0 0 1 123.77 120.00 Tm (PyTorch, JAX, TensorRT-LLM, vLLM, CUDA/C++, Rust, Python, Go, Ray, Kubernetes, Kafka, Flink) Tj ET
+0.100 0.130 0.200 rg
+BT /F2 9.4 Tf 1 0 0 1 54.00 104.70 Tm (Education: ) Tj ET
+0.200 0.240 0.300 rg
+BT /F1 9.4 Tf 1 0 0 1 103.85 104.70 Tm (Ph.D. in Computer Science \(Machine Learning Systems\), University of Washington \(2014\)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000007610 00000 n 
+0000007680 00000 n 
+0000007755 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7833
+%%EOF

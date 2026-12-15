@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Evaluator — Gemini Decisions API + EmbedPDF</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <path d="m9 15 2 2 4-4"></path>
+        </svg>
+      </div>
+      <h1>Resume Evaluator</h1>
+    </div>
+
+    <div class="topbar-actions">
+      <div id="fileBadge" class="file-badge hidden" title="">
+        <span class="file-badge-name" id="fileNameLabel"></span>
+        <span class="file-badge-size" id="fileSizeLabel"></span>
+      </div>
+      <label for="pdfInput" class="primary-btn" id="uploadBtnLabel">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="17 8 12 3 7 8"></polyline>
+          <line x1="12" y1="3" x2="12" y2="15"></line>
+        </svg>
+        <span id="uploadBtnText">Select Resume PDF</span>
+      </label>
+      <input type="file" id="pdfInput" accept="application/pdf,.pdf" hidden>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Pane: EmbedPDF Viewer -->
+    <section class="pdf-pane" id="pdfPane" aria-label="PDF document viewer">
+      <div id="pdfEmptyState" class="pdf-empty">
+        <div class="dropzone" id="dropzone">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="12" y1="18" x2="12" y2="12"></line>
+              <polyline points="9 15 12 12 15 15"></polyline>
+            </svg>
+          </div>
+          <h2>Drop a resume PDF here</h2>
+          <p>The document renders locally in your browser with EmbedPDF while the Decisions API evaluates skills and experience.</p>
+          <label for="pdfInput" class="secondary-btn">Choose PDF from computer</label>
+          <span class="dropzone-hint">Supports PDF files up to 50 MB</span>
+        </div>
+      </div>
+
+      <div id="viewerHost" class="viewer-host hidden">
+        <embedpdf-viewer id="pdfViewer"></embedpdf-viewer>
+      </div>
+    </section>
+
+    <!-- Right Pane: Decisions API Results -->
+    <aside class="results-pane" aria-label="Decisions API evaluation results">
+      <div class="results-inner">
+        <div id="resultsEmpty" class="results-empty">
+          <div class="panel-heading">
+            <h2>Skill &amp; Experience Rubric</h2>
+            <p>Select a resume PDF on the left to run all 5 calibrated decisions in a single API call with zero output tokens.</p>
+          </div>
+
+          <ul class="criteria-preview">
+            <li>
+              <div class="criteria-preview-top">
+                <strong>Seniority Level</strong>
+                <span class="type-pill type-choice">choice</span>
+              </div>
+              <p>Classifies career stage across Entry/Junior, Mid-Level, Senior, Staff/Lead/Exec, or Unclear.</p>
+            </li>
+            <li>
+              <div class="criteria-preview-top">
+                <strong>Primary Skill Domain</strong>
+                <span class="type-pill type-choice">choice</span>
+              </div>
+              <p>Routes into Software Engineering, Data &amp; AI, Product &amp; Design, Business/Ops, or Other.</p>
+            </li>
+            <li>
+              <div class="criteria-preview-top">
+                <strong>Demonstrated Skill Depth</strong>
+                <span class="type-pill type-score">score 0–4</span>
+              </div>
+              <p>Rates applied technical or specialized mastery on an ordered 5-level rubric.</p>
+            </li>
+            <li>
+              <div class="criteria-preview-top">
+                <strong>Leadership &amp; Management</strong>
+                <span class="type-pill type-noul">noul</span>
+              </div>
+              <p>Checks for team leadership, people management, or formal mentoring experience.</p>
+            </li>
+            <li>
+              <div class="criteria-preview-top">
+                <strong>Quantified Impact</strong>
+                <span class="type-pill type-noul">noul</span>
+              </div>
+              <p>Checks whether accomplishments are backed by concrete numbers and measurable outcomes.</p>
+            </li>
+          </ul>
+        </div>
+
+        <section id="statusSection" class="status-card hidden" aria-live="polite">
+          <div class="spinner" aria-hidden="true"></div>
+          <div>
+            <strong>Evaluating resume…</strong>
+            <p>Running 5 decisions with <code>gemini-decision-2-eap</code></p>
+          </div>
+        </section>
+
+        <section id="errorSection" class="error-card hidden" role="alert">
+          <div class="error-body">
+            <strong>Evaluation failed</strong>
+            <p id="errorText"></p>
+          </div>
+          <button type="button" id="retryBtn" class="retry-btn hidden">Retry</button>
+        </section>
+
+        <section id="resultsSection" class="results-content hidden">
+          <div class="results-header">
+            <h2>Decision Results</h2>
+            <div class="telemetry" id="telemetryBar"></div>
+          </div>
+
+          <div id="decisionCards" class="decision-cards"></div>
+
+          <details class="raw-json">
+            <summary>Raw Decisions API Response</summary>
+            <div class="raw-json-toolbar">
+              <button type="button" id="copyJsonBtn" class="copy-btn">Copy JSON</button>
+            </div>
+            <pre id="rawOutput"></pre>
+          </details>
+        </section>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@embedpdf/viewer@3/dist/embedpdf.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
