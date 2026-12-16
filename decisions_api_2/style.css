@@ -450,7 +450,7 @@ code {
   background: #fff5f5;
 }
 
-/* Results Header & Telemetry */
+/* Results Header */
 .results-header {
   display: flex;
   flex-wrap: wrap;
@@ -464,22 +464,6 @@ code {
   margin: 0;
   font-size: 1.05rem;
   font-weight: 700;
-}
-
-.telemetry {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.telemetry-chip {
-  font-size: 0.74rem;
-  color: var(--text-secondary);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  padding: 0.18rem 0.55rem;
-  border-radius: 999px;
-  font-variant-numeric: tabular-nums;
 }
 
 /* Decision Cards */

@@ -16,7 +16,6 @@ const errorSection = document.getElementById('errorSection');
 const errorText = document.getElementById('errorText');
 const retryBtn = document.getElementById('retryBtn');
 const resultsSection = document.getElementById('resultsSection');
-const telemetryBar = document.getElementById('telemetryBar');
 const decisionCards = document.getElementById('decisionCards');
 const rawOutput = document.getElementById('rawOutput');
 const copyJsonBtn = document.getElementById('copyJsonBtn');
@@ -29,9 +28,9 @@ const QUESTION_META = [
     title: 'Seniority Level',
     type: 'choice',
     labels: {
-      entry_junior: 'Entry / Junior (0–2 yrs)',
-      mid_level: 'Mid-Level (3–5 yrs)',
-      senior: 'Senior (6–10 yrs)',
+      entry_junior: 'Entry / Junior (0-2 yrs)',
+      mid_level: 'Mid-Level (3-5 yrs)',
+      senior: 'Senior (6-10 yrs)',
       staff_lead_exec: 'Staff / Lead / Exec (10+ yrs)',
       unclear: 'Unclear / Not a Resume'
     }
@@ -201,7 +200,7 @@ async function runDecisionsAnalysis(base64Pdf) {
       throw new Error(payload.error || `Server responded with ${response.status}`);
     }
 
-    renderResults(payload.decision, payload.meta);
+    renderResults(payload.decision);
   } catch (err) {
     if (err.name === 'AbortError') return;
     showError(err.message || 'An unexpected error occurred.', true);
@@ -222,24 +221,8 @@ function showError(message, canRetry) {
   errorSection.classList.remove('hidden');
 }
 
-function renderResults(decision, meta = {}) {
+function renderResults(decision) {
   const answers = decision?.answers || {};
-  const usage = decision?.usage || {};
-
-  // Telemetry chips
-  const chips = [];
-  if (meta.durationMs != null) {
-    chips.push(`${meta.durationMs} ms`);
-  }
-  if (typeof usage.total_input_tokens === 'number') {
-    chips.push(`${usage.total_input_tokens.toLocaleString()} input tokens`);
-  }
-  if (typeof usage.total_output_tokens === 'number') {
-    chips.push(`${usage.total_output_tokens} output tokens`);
-  }
-  telemetryBar.innerHTML = chips
-    .map((label) => `<span class="telemetry-chip">${escapeHtml(label)}</span>`)
-    .join('');
 
   // Render cards
   decisionCards.innerHTML = '';

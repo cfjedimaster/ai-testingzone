@@ -13,7 +13,7 @@ try {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = process.env.PORT || 3000;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = 'gemini-decision-2-eap';
+const MODEL = 'gemini-decision-2';
 // Decisions API supports inline PDFs up to 50 MB (~68 MB base64 + JSON envelope)
 const MAX_BODY_BYTES = 70 * 1024 * 1024;
 
@@ -31,11 +31,11 @@ const RESUME_QUESTIONS = {
       "What is the candidate's overall career seniority level based on years of experience, job titles, and scope of responsibilities?",
     criteria: {
       entry_junior:
-        'Entry-level or junior (0–2 years, internships, early-career individual contributor).',
+        'Entry-level or junior (0-2 years, internships, early-career individual contributor).',
       mid_level:
-        'Mid-level (3–5 years, independent execution and feature or project ownership).',
+        'Mid-level (3-5 years, independent execution and feature or project ownership).',
       senior:
-        'Senior (6–10 years, owns complex systems or projects, mentors peers).',
+        'Senior (6-10 years, owns complex systems or projects, mentors peers).',
       staff_lead_exec:
         'Staff, Principal, Architect, or Director+ (10+ years or org-wide technical or strategic leadership).',
       unclear:
